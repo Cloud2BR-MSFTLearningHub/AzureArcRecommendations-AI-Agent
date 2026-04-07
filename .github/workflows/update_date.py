@@ -1,4 +1,3 @@
-import os
 import subprocess
 from datetime import datetime, timezone
 
@@ -44,6 +43,3 @@ for file_path in modified_md_files:
     print(f"Updating file: {file_path}")  # Debugging: Print the file being updated
     update_date_in_file(file_path)
 
-# Add and commit changes
-subprocess.run(['git', 'add', '-A'])
-subprocess.run(['git', 'commit', '-m', 'Update last modified date in Markdown files'])

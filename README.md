@@ -6,7 +6,7 @@ Costa Rica
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
 [brown9804](https://github.com/brown9804)
 
-Last updated: 2025-07-30
+Last updated: 2026-04-07
 
 -----------------------------
 
@@ -33,6 +33,8 @@ Last updated: 2025-07-30
 | **Monitoring & Governance**    | - **Azure Monitor + Log Analytics Workspace**<br>- **Power BI**| Tracks pipeline health, AI decisions, execution outcomes; visualizes trends, compliance, and automation SLAs.    |
 
 ## Overview 
+
+> The infrastructure sample for this architecture is available in [terraform-infrastructure](terraform-infrastructure/README.md). It provisions the Azure-side resources for the documented workflow, including the Resource Group, Function App dependencies, monitoring, Logic App, Key Vault, SQL, and the AI service account.
 
 
 <div align="center">
@@ -73,7 +75,7 @@ Last updated: 2025-07-30
 
 <!-- START BADGE -->
 <div align="center">
-  <img src="https://img.shields.io/badge/Total%20views-1296-limegreen" alt="Total views">
-  <p>Refresh Date: 2025-11-13</p>
+  <img src="https://img.shields.io/badge/Total%20views-1282-limegreen" alt="Total views">
+  <p>Refresh Date: 2026-04-07</p>
 </div>
 <!-- END BADGE -->
