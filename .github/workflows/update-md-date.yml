@@ -25,9 +25,6 @@ jobs:
         with:
           python-version: '3.x'
 
-      - name: Install dependencies
-        run: pip install python-dateutil
-
       - name: Configure Git 
         run: |
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
