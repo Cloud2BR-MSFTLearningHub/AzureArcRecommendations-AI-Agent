@@ -1,14 +1,4 @@
-# Demo: Automating Recommendations from Azure Arc with an AI Agent (full-code approach)
-
-Costa Rica
-
-[![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
-[![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
-[Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
-
-Last updated: 2026-04-07
-
------------------------------
+# Demo: Automating Recommendations from Azure Arc with an AI Agent
 
 `Arc API → Function App → AI Foundry → Logic Apps → Monitoring`
 
@@ -17,12 +7,8 @@ Last updated: 2026-04-07
 > - Logic Apps executes or escalates actions.
 > - Monitoring ensures observability and compliance.
 
-> [!IMPORTANT]
-> Disclaimer: This repository contains example of how to automate the recommendations from Azure Arc by introducing an AI-driven agent that not only ingests and processes recommendations but also:
->   - Classify & priority-rank each recommendation
->   - Summarize actionable next steps in natural language
->   - Decide `auto-execute` vs `human-review` paths
->  This is `just a guide`. It is not an official solution. For official guidance, support, or more detailed information. Please refer [RAG with Zero-Trust – Architecture Reference to Microsoft's official documentation](https://github.com/Azure/GPT-RAG) or contact Microsoft directly: [Microsoft Sales and Support](https://support.microsoft.com/contactus?ContactUsExperienceEntryPointAssetId=S.HP.SMC-HOME)
+> **Important**
+> This repository demonstrates how to automate Azure Arc recommendations with an AI-driven agent that ingests and processes recommendations, classifies and priority-ranks them, summarizes actionable next steps, and chooses between `auto-execute` and `human-review` paths. This is a guide, not an official solution. For official reference material, see [RAG with Zero-Trust - Architecture Reference](https://github.com/Azure/GPT-RAG) or [Microsoft Sales and Support](https://support.microsoft.com/contactus?ContactUsExperienceEntryPointAssetId=S.HP.SMC-HOME).
 
 | **Category**                   | **Components**| **Purpose**                                                                                                      |
 |--------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
@@ -34,14 +20,14 @@ Last updated: 2026-04-07
 
 ## Overview 
 
-> The infrastructure sample for this architecture is available in [terraform-infrastructure](terraform-infrastructure/README.md). It provisions the Azure-side resources for the documented workflow, including the Resource Group, Function App dependencies, monitoring, Logic App, Key Vault, SQL, and the AI service account.
+> The infrastructure sample for this architecture is available in the [Terraform infrastructure guide](https://cloud2br-msftlearninghub.github.io/AzureArcRecommendations-AI-Agent/terraform/). It provisions the Azure-side resources for the documented workflow, including the Resource Group, Function App dependencies, monitoring, Logic App, Key Vault, SQL, and the AI service account.
 
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/48774cdd-ba27-404c-b7fc-a124fd176e2a" alt="Centered Image" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px;"/>
 </div>
 
-<details>
+<details markdown="1">
 <summary><b> Workflow details </b> (Click to expand)</summary>
       
 1. Azure Arc API (Source)
@@ -71,11 +57,3 @@ Last updated: 2026-04-07
           - Auto-executed vs manual approvals.
           - SLA compliance and risk reduction trends.
 </details>
-
-
-<!-- START BADGE -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Total%20views-1282-limegreen" alt="Total views">
-  <p>Refresh Date: 2026-04-07</p>
-</div>
-<!-- END BADGE -->
