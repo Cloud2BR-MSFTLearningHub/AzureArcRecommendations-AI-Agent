@@ -173,18 +173,18 @@ resource "azurerm_linux_function_app" "function_app" {
 
   app_settings = merge(
     {
-      "AzureWebJobsStorage"                    = "DefaultEndpointsProtocol=https;AccountName=${azurerm_storage_account.storage_runtime.name};AccountKey=${azurerm_storage_account.storage_runtime.primary_access_key};EndpointSuffix=core.windows.net"
-      "FUNCTIONS_EXTENSION_VERSION"            = "~4"
-      "FUNCTIONS_WORKER_RUNTIME"               = "python"
-      "WEBSITE_RUN_FROM_PACKAGE"               = "1"
-      "WORKLOAD_NAME"                          = var.workload_name
-      "AZURE_CLIENT_ID"                        = azurerm_user_assigned_identity.managed_identity.client_id
-      "KEY_VAULT_NAME"                         = azurerm_key_vault.key_vault.name
-      "DATA_STORAGE_ACCOUNT_NAME"              = var.enable_data_storage_account ? azurerm_storage_account.storage_data[0].name : ""
-      "SQL_SERVER_FQDN"                        = var.enable_sql_backend ? azurerm_mssql_server.sql[0].fully_qualified_domain_name : ""
-      "SQL_DATABASE_NAME"                      = var.enable_sql_backend ? azurerm_mssql_database.sql_database[0].name : ""
-      "AI_SERVICE_ENDPOINT"                    = var.enable_ai_service ? azurerm_cognitive_account.ai[0].endpoint : ""
-      "APPLICATIONINSIGHTS_CONNECTION_STRING"  = azurerm_application_insights.application_insights.connection_string
+      "AzureWebJobsStorage"                   = "DefaultEndpointsProtocol=https;AccountName=${azurerm_storage_account.storage_runtime.name};AccountKey=${azurerm_storage_account.storage_runtime.primary_access_key};EndpointSuffix=core.windows.net"
+      "FUNCTIONS_EXTENSION_VERSION"           = "~4"
+      "FUNCTIONS_WORKER_RUNTIME"              = "python"
+      "WEBSITE_RUN_FROM_PACKAGE"              = "1"
+      "WORKLOAD_NAME"                         = var.workload_name
+      "AZURE_CLIENT_ID"                       = azurerm_user_assigned_identity.managed_identity.client_id
+      "KEY_VAULT_NAME"                        = azurerm_key_vault.key_vault.name
+      "DATA_STORAGE_ACCOUNT_NAME"             = var.enable_data_storage_account ? azurerm_storage_account.storage_data[0].name : ""
+      "SQL_SERVER_FQDN"                       = var.enable_sql_backend ? azurerm_mssql_server.sql[0].fully_qualified_domain_name : ""
+      "SQL_DATABASE_NAME"                     = var.enable_sql_backend ? azurerm_mssql_database.sql_database[0].name : ""
+      "AI_SERVICE_ENDPOINT"                   = var.enable_ai_service ? azurerm_cognitive_account.ai[0].endpoint : ""
+      "APPLICATIONINSIGHTS_CONNECTION_STRING" = azurerm_application_insights.application_insights.connection_string
     },
     var.function_app_settings
   )
